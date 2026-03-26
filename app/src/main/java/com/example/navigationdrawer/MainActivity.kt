@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -64,7 +65,7 @@ fun LearnNavDrawer(modifier: Modifier = Modifier) {
     val context = LocalContext.current.applicationContext
 
     ModalNavigationDrawer(
-        modifier = modifier, // Applying the padding modifier here
+        modifier = modifier.fillMaxSize(),
         drawerState = drawerState,
         gesturesEnabled = true,
         drawerContent = {
